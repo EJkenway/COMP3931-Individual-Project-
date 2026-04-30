@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>TruthLens Manual</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>TruthLens <span class="badge">Manual</span></h1>
+    <p class="description">
+      Enter the claim text yourself, select only the relevant image area, and run local multimodal misinformation detection.
+    </p>
+
+    <label class="field-label" for="manualText">Text for analysis</label>
+    <textarea id="manualText" placeholder="Paste or type the text that should be analysed."></textarea>
+
+    <button id="selectAreaBtn" class="secondary-button">Select Screenshot Area</button>
+    <button id="analyseBtn">Analyse Text + Selected Image</button>
+
+    <div id="status" class="status">Ready.</div>
+
+    <div id="screenshotCard" class="screenshot-card hidden">
+      <h2>Selected Screenshot Area</h2>
+      <img id="screenshotPreview" alt="Selected screenshot preview" />
+      <button id="clearScreenshotBtn" class="danger-button">Clear Selected Image</button>
+    </div>
+
+    <div id="resultCard" class="result-card hidden">
+      <h2>Prediction Result</h2>
+      <div class="result-row">
+        <span class="label-name">Label:</span>
+        <span id="labelValue">-</span>
+      </div>
+      <div class="result-row">
+        <span class="label-name">Confidence:</span>
+        <span id="confidenceValue">-</span>
+      </div>
+      <div class="result-row">
+        <span class="label-name">Text Length:</span>
+        <span id="textLengthValue">-</span>
+      </div>
+      <div id="probSection">
+        <h3>All Probabilities</h3>
+        <div id="probList"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

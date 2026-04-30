@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>TruthLens OCR</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>TruthLens <span class="badge">OCR</span></h1>
+    <p class="description">
+      Capture the current webpage, extract text via OCR, and run local misinformation detection.
+    </p>
+
+    <button id="analyseBtn">Analyse Current Page</button>
+
+    <div id="status" class="status">Ready.</div>
+
+    <div id="resultCard" class="result-card hidden">
+      <h2>Prediction Result</h2>
+      <div class="result-row">
+        <span class="label-name">Label:</span>
+        <span id="labelValue">-</span>
+      </div>
+      <div class="result-row">
+        <span class="label-name">Confidence:</span>
+        <span id="confidenceValue">-</span>
+      </div>
+      <div id="probSection">
+        <h3>All Probabilities</h3>
+        <div id="probList"></div>
+      </div>
+    </div>
+
+    <div id="ocrCard" class="ocr-card hidden">
+      <h2>OCR Extracted Text</h2>
+      <div id="ocrText" class="ocr-text"></div>
+    </div>
+
+    <div id="screenshotCard" class="screenshot-card hidden">
+      <h2>Captured Screenshot</h2>
+      <img id="screenshotPreview" alt="Screenshot preview" />
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

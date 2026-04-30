@@ -1,0 +1,19 @@
+name: truthlens
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - pytorch>=2.1
+  - torchvision
+  - pillow
+  - numpy
+  - pip:
+      - fastapi>=0.110
+      - "uvicorn[standard]>=0.27"
+      - pydantic>=2.5
+      - python-multipart
+      - open_clip_torch>=2.24
+      - easyocr>=1.7

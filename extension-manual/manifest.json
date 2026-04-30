@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "TruthLens Manual Prototype",
+  "version": "1.0.0",
+  "description": "Manual text input plus user-selected screenshot region for local multimodal misinformation detection.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage",
+    "tabs"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1:8002/*",
+    "http://localhost:8002/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "TruthLens Manual",
+    "default_popup": "popup.html"
+  }
+}
