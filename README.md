@@ -76,7 +76,19 @@ pip install \
 
 ### 3.3 Model Checkpoint
 
-Make sure [backend/clip_albef_final.pt](backend/clip_albef_final.pt) exists. To load the checkpoint from a different path, override the default with an environment variable:
+The trained checkpoint exceeds GitHub's file-size limit, so it is **not** included in this repository. It is hosted on the University of Leeds OneDrive and is accessible only with a Leeds account:
+
+**Download:** [clip_albef_final.pt (Leeds OneDrive — internal access only)](https://leeds365-my.sharepoint.com/:u:/g/personal/sc222yz_leeds_ac_uk/IQC1DtRHoqBsR7xrljjuDjSCAdyNNBgZwFEpCf9LXcI3tzo?e=fCET25)
+
+After downloading, place the file at:
+
+```
+app/backend/clip_albef_final.pt
+```
+
+i.e. directly inside the [backend/](backend/) folder, alongside `app.py` / `model_inference.py`. Keep the filename as `clip_albef_final.pt` — the three backends look for that exact name (see [app.py:15](backend/app.py#L15), [app_ocr.py:16](backend/app_ocr.py#L16), [app_manual.py:15](backend/app_manual.py#L15)).
+
+To load the checkpoint from a different location, override the default path with an environment variable:
 
 ```bash
 export MODEL_PATH=/absolute/path/to/clip_albef_final.pt
