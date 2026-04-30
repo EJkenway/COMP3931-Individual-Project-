@@ -1,0 +1,13 @@
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Model files
+*.pt
+*.pth
+*.ckpt
+*.safetensors
